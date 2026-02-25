@@ -1,0 +1,21 @@
+[package]
+name = "restaurant-review"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+test-helpers = []
+
+[dependencies]
+serpapi-search-rust = "0.1.1"
+anyhow = "1.0.101"
+serde = { version = "1.0.228", features = ["derive"] }
+reqwest = { version = "0.11.27", features = ["json"] }
+serde_json = "1.0.149"
+tokio = { version = "1.49.0", features = ["full"] }
+async-openai = "0.24"
+dotenvy = "0.15.7"
+log = "0.4"
+env_logger = "0.11"
+config = { version = "0.15.19", features = ["toml"] }
+async-trait = "0.1"
